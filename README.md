@@ -3,9 +3,11 @@
 **AI255TBD Edge AI · Module 2 assignment: Sensor Data Acquisition on the Board**
 Team of four · one ESP32-S3-DevKitC-1 N16R8 per team
 
-Your laptop plays the doorbell's microphone. You stream your team's audio from
+Your laptop plays the doorbell's microphone. 
+You stream your team's audio from
 Python to the ESP32-S3. The board keeps the recording, turns it into features
-as the sound arrives, and sends those features back. You prove that nothing was
+as the sound arrives, and sends those features back. 
+You prove that nothing was
 lost, build a labelled dataset, and measure how different the board's features
 are from the laptop's.
 
